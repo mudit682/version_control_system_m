@@ -1,0 +1,83 @@
+.gh-header {
+  background-color: #24292f;
+  border-bottom: 1px solid #30363d;
+  color: #f0f6fc;
+}
+
+.gh-header__container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.gh-header__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+}
+
+.gh-header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #f0f6fc;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.gh-header__brand:hover {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.gh-header__logo {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.gh-header__wordmark {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.gh-header__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.gh-header__link {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #f0f6fc;
+  text-decoration: none;
+  padding: 6px 0;
+  white-space: nowrap;
+}
+
+.gh-header__link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .gh-header__container {
+    padding: 0 12px;
+  }
+
+  .gh-header__nav {
+    min-height: 44px;
+  }
+
+  .gh-header__link {
+    font-size: 13px;
+  }
+}

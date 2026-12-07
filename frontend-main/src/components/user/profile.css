@@ -1,0 +1,257 @@
+.profile-page {
+  --profile-bg: #f6f8fa;
+  --profile-surface: #ffffff;
+  --profile-border: #d0d7de;
+  --profile-border-muted: #eaeef2;
+  --profile-text: #24292f;
+  --profile-text-muted: #57606a;
+  --profile-accent: #0969da;
+  --profile-accent-hover: #0550ae;
+  --profile-danger: #cf222e;
+  --profile-danger-hover: #a40e26;
+  --profile-shadow: 0 1px 0 rgba(27, 31, 36, 0.04);
+  --profile-radius: 6px;
+  --profile-max-width: 1280px;
+
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--profile-bg);
+  color: var(--profile-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+    sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  align-self: stretch;
+}
+
+.profile-subnav {
+  max-width: var(--profile-max-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  border-bottom: 1px solid var(--profile-border);
+  background: var(--profile-surface);
+}
+
+.profile-page-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  max-width: var(--profile-max-width);
+  margin: 0 auto;
+  padding: 1.5rem;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: auto;
+  color: var(--profile-text);
+}
+
+.user-profile-section {
+  flex-shrink: 0;
+  width: 280px;
+  padding: 1.25rem;
+  background: var(--profile-surface);
+  border: 1px solid var(--profile-border);
+  border-radius: var(--profile-radius);
+  box-shadow: var(--profile-shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.profile-image {
+  margin: 0 auto 1rem;
+  width: 280px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  height: auto;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #eaeef2 0%, #d0d7de 100%);
+  border: 1px solid var(--profile-border);
+}
+
+.user-profile-section .name h3 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--profile-text);
+  word-break: break-word;
+}
+
+.follow-btn {
+  width: 100%;
+  margin: 0 0 1rem;
+  height: 32px;
+  padding: 0 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  font-family: inherit;
+  border-radius: var(--profile-radius);
+  border: 1px solid rgba(27, 31, 36, 0.15);
+  background-color: #2da44e;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.follow-btn:hover {
+  background-color: #2c974b;
+}
+
+.follower {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  width: 100%;
+  margin: 0;
+}
+
+.follower p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--profile-text-muted);
+}
+
+.follower p strong {
+  font-weight: 600;
+  color: var(--profile-text);
+}
+
+.heat-map-section {
+  flex: 1;
+  min-width: 0;
+  padding: 1.25rem 1.5rem;
+  background: var(--profile-surface);
+  border: 1px solid var(--profile-border);
+  border-radius: var(--profile-radius);
+  box-shadow: var(--profile-shadow);
+}
+
+.profile-contributions__title {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--profile-text);
+}
+
+.profile-contributions .HeatMapProfile {
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 160px;
+  color: var(--profile-text-muted) !important;
+}
+
+.profile-logout-btn {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--profile-danger);
+  background: var(--profile-surface);
+  border: 1px solid var(--profile-border);
+  border-radius: var(--profile-radius);
+  box-shadow: var(--profile-shadow);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.profile-logout-btn:hover {
+  color: #ffffff;
+  background-color: var(--profile-danger);
+  border-color: var(--profile-danger);
+}
+
+.profile-logout-btn:focus-visible {
+  outline: 2px solid var(--profile-accent);
+  outline-offset: 2px;
+}
+
+/* Legacy repo styles (if used elsewhere) */
+.user-repo-section {
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.repo-card-wrapper {
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  padding: 2.5rem 1.25rem;
+}
+
+.repo {
+  border: 1px solid var(--profile-border);
+  border-radius: var(--profile-radius);
+  width: 400px;
+  max-width: 100%;
+  min-height: 210px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--profile-surface);
+  box-shadow: var(--profile-shadow);
+}
+
+.repo-name {
+  cursor: pointer;
+  color: var(--profile-accent);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.repo-name:hover {
+  text-decoration: underline;
+}
+
+.description {
+  color: var(--profile-text-muted);
+  font-size: 0.9375rem;
+}
+
+@media screen and (max-width: 900px) {
+  .profile-page-wrapper {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .user-profile-section {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .profile-image {
+    width: 160px;
+  }
+
+  .heat-map-section {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 570px) {
+  .profile-subnav {
+    padding: 0 1rem;
+    overflow-x: auto;
+  }
+
+  .profile-logout-btn {
+    bottom: 1rem;
+    right: 1rem;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .repo {
+    width: 100%;
+  }
+}

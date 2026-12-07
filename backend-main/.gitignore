@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local custom VCS test artifacts
+.apnaGit/
+hello.txt
+
+# OS files
+.DS_Store
